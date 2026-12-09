@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { BUYBACK_FILTER_PREDICATES } from '@/buyback/buyback-view';
 import { PLEDGE_FILTER_PREDICATES } from '@/hangar/filters';
-import { buildWarbondOffers, ownedCounts } from '@/store/warbond';
+import { buildWarbondOffers, createShipLookup, ownedCounts } from '@/store/warbond';
+import { buybackCcuSpan, hangarCcuSpan, incompatibleCcus } from '@/store/incompatible-ccus';
 import { demoCatalog } from './catalog';
 import { generatedDemo, justBoughtOf } from './demo';
 import { demoEvents } from './demo-events';
@@ -161,6 +162,34 @@ describe('the own CCUs of a warbond offer in the default demo (#395)', () => {
       return new Set(amounts).size >= 3 && amounts.some((amount) => amount < 0);
     });
     expect(sortable).toBeDefined();
+  });
+});
+
+describe('the incompatible CCUs of an expanded CCU in the default demo (#672)', () => {
+  const { priceOf } = createShipLookup(catalog.ships);
+
+  it('has a hangar CCU with several, of a discount and a surcharge, one with several pledges', () => {
+    const found = pledges.some((pledge) => {
+      const span = hangarCcuSpan(pledge, priceOf);
+      const ccus = span ? incompatibleCcus(pledges, priceOf, span, pledge.id) : [];
+      const amounts = ccus.flatMap((ccu) => ccu.discount?.amount ?? []);
+      return (
+        amounts.some((amount) => amount > 0) &&
+        amounts.some((amount) => amount < 0) &&
+        ccus.some((ccu) => ccu.ids.length > 1)
+      );
+    });
+    expect(found).toBe(true);
+  });
+
+  it('has a buy back CCU with some, and one RSI cannot sell again without a section', () => {
+    const spans = buyback
+      .filter((pledge) => pledge.isCcu)
+      .map((pledge) => buybackCcuSpan(pledge, catalog.ships, priceOf));
+    expect(spans.some((span) => span && incompatibleCcus(pledges, priceOf, span).length > 0)).toBe(
+      true,
+    );
+    expect(spans.some((span) => span === undefined)).toBe(true);
   });
 });
 

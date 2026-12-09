@@ -101,6 +101,11 @@ It must always be able to show, in both themes:
 - The "Ship upgrade" button above the manager, on every tab (#374, #388), disabled with its tooltip.
 - The sortable "Your CCUs between" table of a warbond CCU (#395): at least three own CCUs with
   different discounts, one of them a surcharge, sorted by each column.
+- The incompatible CCUs of an expanded CCU (#672, demo cases in #504): "Your CCUs between" in a
+  hangar CCU's details, collapsed with its count and opened, with a discount and a surcharge and
+  several pledges of one CCU, sorted by each column (the order shared with the warbond tables);
+  a buy back CCU's, and none on one RSI can't sell again; "Show in My Hangar" with the demo's
+  CCUs only.
 - The "x from <ship>" tag of a warbond CCU (#399): first, without "x to <ship>", on one offer (a
   demo warbond offer for a ship the hangar's CCUs only start from), and next to the other two tags.
 - The table of all ships (#385, #390): counts from the demo hangar and buy back only; ships with and

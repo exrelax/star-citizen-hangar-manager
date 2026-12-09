@@ -50,6 +50,8 @@
     "warbondCollisions": "CCU incompatibles avec le warbond $1",
     "warbondCollisionsEmpty": "Plus aucun de tes CCU ne chevauche la fourchette de prix du warbond $1.",
     "warbondCollisionsShow": "Afficher dans My Hangar",
+    "incompatibleCcus": "CCU incompatibles avec $1",
+    "incompatibleCcusEmpty": "Plus aucun de tes CCU ne chevauche la fourchette de prix de $1.",
     "paintsToOptimize": "Peintures à optimiser",
     "ccuGroup": "CCU Check : $1",
     "ccuBaseShip": "CCU depuis $1",
@@ -1896,6 +1898,10 @@
         "no": "Probablement pas offrable"
       }
     }
+  },
+  "incompatibleCcus": {
+    "hint": "Ces CCU de ton hangar chevauchent la plage de prix de ce CCU, de $1 à $2 : ils ne peuvent donc pas être dans la même chaîne que lui. Les CCU qui se terminent à $1 ou commencent à $2 le peuvent.",
+    "buybackHint": "Une fois racheté, ce CCU ne pourrait pas être dans la même chaîne que ces CCU de ton hangar : ils chevauchent sa plage de prix, de $1 à $2. Les CCU qui se terminent à $1 ou commencent à $2 le pourraient."
   },
   "ccuConsultant": {
     "title": "CCU Check",
