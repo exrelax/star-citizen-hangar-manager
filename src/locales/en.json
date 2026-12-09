@@ -50,6 +50,8 @@
     "warbondCollisions": "CCUs incompatible with the warbond $1",
     "warbondCollisionsEmpty": "None of your CCUs overlaps the price range of the warbond $1 any more.",
     "warbondCollisionsShow": "Show in My Hangar",
+    "incompatibleCcus": "CCUs incompatible with $1",
+    "incompatibleCcusEmpty": "None of your CCUs overlaps the price range of $1 any more.",
     "paintsToOptimize": "Paints to optimize",
     "ccuGroup": "CCU Check: $1",
     "ccuBaseShip": "CCUs from $1",
@@ -1896,6 +1898,10 @@
         "no": "Probably not giftable"
       }
     }
+  },
+  "incompatibleCcus": {
+    "hint": "These CCUs of your hangar overlap this CCU's price span from $1 to $2, so they can't be in the same chain with it. CCUs ending at $1 or starting at $2 can.",
+    "buybackHint": "Bought back, this CCU couldn't be in the same chain with these CCUs of your hangar: they overlap its price span from $1 to $2. CCUs ending at $1 or starting at $2 could."
   },
   "ccuConsultant": {
     "title": "CCU Check",

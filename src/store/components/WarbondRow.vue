@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { formatDiscount, formatPercent, formatUsd } from '@/hangar/discount-format';
+import { formatPercent, formatUsd } from '@/hangar/discount-format';
 import SvgIcon from '@/icons/SvgIcon.vue';
 import { localized } from '@/events/events';
 import { i18n, locale } from '@/i18n';
@@ -16,14 +16,8 @@ import { openListShortcut } from '@/hangar/list-shortcut';
 import { warbondCollisionsShortcut } from '../warbond-collisions-shortcut';
 import WatchlistBadge from '@/watchlists/components/WatchlistBadge.vue';
 import { itemKey } from '@/watchlists/watchlists';
-import SortableTh from '@/shared/components/SortableTh.vue';
-import { nextSort } from '@/shared/table-sort';
-import {
-  OWNED_CCU_SORT_COLUMNS,
-  sortOwnedCcus,
-  type OwnedCcuColumn,
-  type OwnedCcuSort,
-} from '../owned-ccu-sort';
+import OwnedCcusTable from './OwnedCcusTable.vue';
+import type { OwnedCcuSort } from '../owned-ccu-sort';
 // Shared, unscoped styles of the store's tables; a plain import, as `<style src>` of the same file
 // in several components breaks the build.
 import './store-table.css';
@@ -35,10 +29,6 @@ const props = defineProps<{
 }>();
 
 const emit = defineEmits<{ 'update:ownedSort': [sort: OwnedCcuSort] }>();
-
-/** A click on a column head: sorts by it, a second click reverses the order. */
-const sortBy = (column: OwnedCcuColumn) =>
-  emit('update:ownedSort', nextSort(props.ownedSort, column, OWNED_CCU_SORT_COLUMNS[column].first));
 
 const expanded = ref(false);
 
@@ -71,25 +61,6 @@ const endLabel = computed(() =>
 
 const discountText = computed(
   () => `−${usd(props.offer.discount)} (${formatPercent(props.offer.percent, locale.value)})`,
-);
-
-/**
- * The hangar's colliding CCUs in the chosen order, with their discount formatted once: the amount
- * and the percentage in columns of their own (#395).
- */
-const owned = computed(() =>
-  sortOwnedCcus(props.offer.owned, props.ownedSort).map((ccu) => {
-    const shown = ccu.discount && formatDiscount(ccu.discount, locale.value);
-    const sign = !ccu.discount?.amount ? '' : shown?.isSurcharge ? '+' : '−';
-    return {
-      ...ccu,
-      shown: shown && {
-        ...shown,
-        amount: `${sign}${usd(Math.abs(ccu.discount!.amount))}`,
-        percent: `${sign}${formatPercent(Math.abs(ccu.discount!.percent), locale.value)}`,
-      },
-    };
-  }),
 );
 
 /** The hangar's CCUs to this very ship, and its other CCUs that can't be chained with it. */
@@ -242,74 +213,16 @@ const earlier = computed(() =>
           {{ i18n.t('store.ownedTitle', [usd(offer.target.price), usd(offer.target.ship.msrp)]) }}
         </h4>
         <p class="shm-hint">{{ i18n.t('store.ownedHint') }}</p>
-        <p v-if="!owned.length" class="shm-hint">{{ i18n.t('store.ownedNone') }}</p>
-        <table v-else class="shm-warbond-table is-small">
-          <thead>
-            <tr>
-              <SortableTh column="ccu" :sort="ownedSort" @sort="sortBy">
-                {{ i18n.t('store.colCcu') }}
-              </SortableTh>
-              <SortableTh column="shipPrices" :sort="ownedSort" numeric @sort="sortBy">
-                {{ i18n.t('store.colShipPrices') }}
-              </SortableTh>
-              <SortableTh column="count" :sort="ownedSort" numeric @sort="sortBy">
-                {{ i18n.t('store.colCount') }}
-              </SortableTh>
-              <SortableTh column="value" :sort="ownedSort" numeric class="shm-value" @sort="sortBy">
-                {{ i18n.t('store.colValue') }}
-              </SortableTh>
-              <SortableTh
-                column="discount"
-                :sort="ownedSort"
-                numeric
-                class="shm-value"
-                @sort="sortBy"
-              >
-                {{ i18n.t('store.colDiscount') }}
-              </SortableTh>
-              <SortableTh column="percent" :sort="ownedSort" numeric @sort="sortBy">
-                <span
-                  v-tooltip="i18n.t('store.colDiscountPercentHint')"
-                  :aria-label="i18n.t('store.colDiscountPercentHint')"
-                  >{{ i18n.t('store.colDiscountPercent') }}</span
-                >
-              </SortableTh>
-            </tr>
-          </thead>
-          <tbody>
-            <tr v-for="ccu in owned" :key="ccu.ids[0]">
-              <td>{{ ccu.from.name }} → {{ ccu.to.name }}</td>
-              <td class="is-number is-muted">
-                {{ usd(ccu.from.price) }} → {{ usd(ccu.to.price) }}
-              </td>
-              <td class="is-number">{{ ccu.ids.length }}×</td>
-              <td class="is-number shm-value">{{ usd(ccu.valueUsd) }}</td>
-              <td class="is-number shm-value">
-                <span
-                  v-if="ccu.shown"
-                  v-tooltip="ccu.shown.title"
-                  class="shm-discount"
-                  :class="{ 'is-surcharge': ccu.shown.isSurcharge }"
-                >
-                  {{ ccu.shown.amount }}
-                </span>
-              </td>
-              <td class="is-number">
-                <span
-                  v-if="ccu.shown"
-                  v-tooltip="ccu.shown.title"
-                  class="shm-discount"
-                  :class="{ 'is-surcharge': ccu.shown.isSurcharge }"
-                >
-                  {{ ccu.shown.percent }}
-                </span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+        <p v-if="!offer.owned.length" class="shm-hint">{{ i18n.t('store.ownedNone') }}</p>
+        <OwnedCcusTable
+          v-else
+          :ccus="offer.owned"
+          :sort="ownedSort"
+          @update:sort="(sort) => emit('update:ownedSort', sort)"
+        />
         <!-- My Hangar with just these CCUs, a List Shortcut (#429). -->
         <button
-          v-if="owned.length"
+          v-if="offer.owned.length"
           type="button"
           class="shm-button shm-warbond-show"
           @click="showCollisions"

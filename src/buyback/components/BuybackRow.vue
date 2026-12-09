@@ -26,6 +26,7 @@ import WatchlistBadge from '@/watchlists/components/WatchlistBadge.vue';
 import WatchlistPicker from '@/watchlists/components/WatchlistPicker.vue';
 import { itemKey } from '@/watchlists/watchlists';
 import PriceIncreaseBadge from '@/price-increases/components/PriceIncreaseBadge.vue';
+import IncompatibleCcus from '@/ccu-consultant/components/IncompatibleCcus.vue';
 
 const props = defineProps<{
   pledge: BuybackView;
@@ -324,6 +325,8 @@ const kind = computed(() =>
           </li>
         </ul>
         <p v-else class="shm-hint">{{ i18n.t('buyback.contains', [pledge.contained]) }}</p>
+        <!-- The hangar's CCUs it couldn't be chained with once bought back (#672). -->
+        <IncompatibleCcus v-if="pledge.isCcu" :ccu="{ list: 'buyback', pledge }" />
         <ExternalLinks :ships="pledge.ships" />
         <WatchlistPicker :item="watchItem" />
       </div>

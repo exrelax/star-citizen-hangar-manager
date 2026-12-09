@@ -27,6 +27,7 @@ import { futureDiscount } from '@/price-increases/future-discount';
 import { formatExpectedTime } from '@/price-increases/price-increase-label';
 import UpgradeLog from './UpgradeLog.vue';
 import CcuCoverage from '@/ccu-consultant/components/CcuCoverage.vue';
+import IncompatibleCcus from '@/ccu-consultant/components/IncompatibleCcus.vue';
 import { useProvidedCcuCoverage, useProvidedCoverageSources } from '@/ccu-consultant/coverage';
 import { useProvidedAlwaysAvailable } from '@/ccu-consultant/always-available';
 import { alwaysAvailableHintOf, baseMissingOf } from '@/ccu-consultant/ccu-labels';
@@ -611,6 +612,8 @@ const toggle = () => {
           :hide-values="rebuyDisplay.hideValues"
         />
         <CcuCoverage v-if="pledge.isCcu && coverage" :coverage="coverage" />
+        <!-- The hangar's CCUs it can't be chained with (#672). -->
+        <IncompatibleCcus v-if="pledge.isCcu" :ccu="{ list: 'hangar', pledge }" />
         <UpgradeLog
           v-if="pledge.isUpgraded"
           :pledge-id="pledge.id"
