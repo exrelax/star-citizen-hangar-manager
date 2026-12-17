@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 8,
-  "changedAt": "2026-11-22T10:46:08.983Z",
-  "generatedAt": "2026-11-22T10:46:08.983Z",
+  "revision": 9,
+  "changedAt": "2026-12-17T10:58:29.828Z",
+  "generatedAt": "2026-12-17T10:58:29.828Z",
   "sources": [
     {
       "id": "ship-matrix",
@@ -286,6 +286,7 @@
     {"id":327,"name":"ATLS IKTI Akuma","manufacturer":"Argo Astronautics","wikiName":"ATLS IKTI Akuma","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":50,"from":"2026-11-12"}],"retired":[]},
     {"id":328,"name":"Sabre Raven EX","manufacturer":"Aegis Dynamics","wikiName":"Sabre Raven EX","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":185,"from":"2026-11-12"}],"retired":[]},
     {"id":329,"name":"Marauder","manufacturer":"Drake Interplanetary","wikiName":"Marauder","status":[{"value":"flight-ready","from":"2026-11-17"}],"alwaysAvailable":[],"msrp":[{"value":150,"from":"2026-11-22"}],"retired":[]},
-    {"id":330,"name":"Hyūn","manufacturer":"Gatac Manufacture","wikiName":"Hyūn","status":[{"value":"flight-ready","from":"2026-11-21"}],"alwaysAvailable":[],"msrp":[{"value":220,"from":"2026-11-21"}],"retired":[]}
+    {"id":330,"name":"Hyūn","manufacturer":"Gatac Manufacture","wikiName":"Hyūn","status":[{"value":"flight-ready","from":"2026-11-21"}],"alwaysAvailable":[],"msrp":[{"value":220,"from":"2026-11-21"}],"retired":[]},
+    {"id":331,"name":"M60","manufacturer":"Origin Jumpworks","wikiName":"M60","status":[{"value":"in-production","from":"2026-12-17"}],"alwaysAvailable":[],"msrp":[{"value":110,"from":"2026-12-17"}],"retired":[]}
   ]
 }
