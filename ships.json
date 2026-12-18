@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 9,
-  "changedAt": "2026-12-17T10:58:29.828Z",
-  "generatedAt": "2026-12-17T10:58:29.828Z",
+  "revision": 10,
+  "changedAt": "2026-12-18T10:34:08.649Z",
+  "generatedAt": "2026-12-18T10:34:08.649Z",
   "sources": [
     {
       "id": "ship-matrix",
@@ -165,7 +165,7 @@
     {"id":180,"name":"Ranger RC","manufacturer":"Tumbril","wikiName":"Ranger RC","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":35,"from":"2026-11-12"}],"retired":[]},
     {"id":181,"name":"Ranger TR","manufacturer":"Tumbril","wikiName":"Ranger TR","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":40,"from":"2026-11-12"}],"retired":[]},
     {"id":182,"name":"Ranger CV","manufacturer":"Tumbril","wikiName":"Ranger CV","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":35,"from":"2026-11-12"}],"retired":[]},
-    {"id":183,"name":"Ballista","manufacturer":"Anvil Aerospace","wikiName":"Ballista","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[{"from":"2026-11-12"}],"msrp":[{"value":140,"from":"2026-11-12"}],"retired":[]},
+    {"id":183,"name":"HM6 Ballista","manufacturer":"Anvil Aerospace","wikiName":"Ballista","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[{"from":"2026-11-12"}],"msrp":[{"value":140,"from":"2026-11-12"}],"retired":[]},
     {"id":184,"name":"Anvil Ballista Snowblind","manufacturer":"Anvil Aerospace","wikiName":"Ballista Snowblind","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":140,"from":"2026-11-12"}],"retired":[]},
     {"id":185,"name":"Anvil Ballista Dunestalker","manufacturer":"Anvil Aerospace","wikiName":"Ballista Dunestalker","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":140,"from":"2026-11-12"}],"retired":[]},
     {"id":186,"name":"Nautilus","manufacturer":"Aegis Dynamics","wikiName":"Nautilus","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":725,"from":"2026-11-12"}],"retired":[]},
@@ -198,7 +198,7 @@
     {"id":222,"name":"Railen","manufacturer":"Gatac Manufacture","wikiName":"Railen","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":400,"from":"2026-11-12"}],"retired":[]},
     {"id":223,"name":"400i","manufacturer":"Origin Jumpworks","wikiName":"400i","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":250,"from":"2026-11-12"}],"retired":[]},
     {"id":224,"name":"Liberator","manufacturer":"Anvil Aerospace","wikiName":"Liberator","status":[{"value":"in-concept","from":"2026-11-12","to":"2026-11-16"},{"value":"flight-ready","from":"2026-11-16"}],"alwaysAvailable":[],"msrp":[{"value":575,"from":"2026-11-12","to":"2026-11-16"},{"value":600,"from":"2026-11-16"}],"retired":[]},
-    {"id":225,"name":"Spartan","manufacturer":"Anvil Aerospace","wikiName":"Spartan","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":80,"from":"2026-11-12"}],"retired":[]},
+    {"id":225,"name":"HM6 Spartan","manufacturer":"Anvil Aerospace","wikiName":"Spartan","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":80,"from":"2026-11-12"}],"retired":[]},
     {"id":226,"name":"RAFT","manufacturer":"Argo Astronautics","wikiName":"RAFT","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":190,"from":"2026-11-12"}],"retired":[]},
     {"id":227,"name":"Odyssey","manufacturer":"MISC","wikiName":"Odyssey","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":700,"from":"2026-11-12"}],"retired":[]},
     {"id":228,"name":"Cutlass Steel","manufacturer":"Drake Interplanetary","wikiName":"Cutlass Steel","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":235,"from":"2026-11-12"}],"retired":[]},
@@ -206,7 +206,7 @@
     {"id":230,"name":"Expanse","manufacturer":"MISC","wikiName":"Expanse","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":150,"from":"2026-11-12"}],"retired":[]},
     {"id":231,"name":"Mule","manufacturer":"Drake Interplanetary","wikiName":"Mule","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":45,"from":"2026-11-12"}],"retired":[]},
     {"id":232,"name":"Legionnaire","manufacturer":"Anvil Aerospace","wikiName":"Legionnaire","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":120,"from":"2026-11-12"}],"retired":[]},
-    {"id":233,"name":"Centurion","manufacturer":"Anvil Aerospace","wikiName":"Centurion","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[{"from":"2026-11-12"}],"msrp":[{"value":110,"from":"2026-11-12"}],"retired":[]},
+    {"id":233,"name":"HM6 Centurion","manufacturer":"Anvil Aerospace","wikiName":"Centurion","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[{"from":"2026-11-12"}],"msrp":[{"value":110,"from":"2026-11-12"}],"retired":[]},
     {"id":234,"name":"C1 Spirit","manufacturer":"Crusader Industries","wikiName":"C1 Spirit","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[{"from":"2026-11-12"}],"msrp":[{"value":125,"from":"2026-11-12"}],"retired":[]},
     {"id":237,"name":"A1 Spirit","manufacturer":"Crusader Industries","wikiName":"A1 Spirit","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":200,"from":"2026-11-12"}],"retired":[]},
     {"id":239,"name":"E1 Spirit","manufacturer":"Crusader Industries","wikiName":"E1 Spirit","status":[{"value":"in-concept","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":150,"from":"2026-11-12"}],"retired":[]},
