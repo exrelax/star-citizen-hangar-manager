@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 10,
-  "changedAt": "2026-12-18T10:34:08.649Z",
-  "generatedAt": "2026-12-18T10:34:08.649Z",
+  "revision": 11,
+  "changedAt": "2026-12-19T10:03:16.246Z",
+  "generatedAt": "2026-12-19T10:03:16.246Z",
   "sources": [
     {
       "id": "ship-matrix",
@@ -231,7 +231,7 @@
     {"id":265,"name":"Syulen","manufacturer":"Gatac Manufacture","wikiName":"Syulen","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[{"from":"2026-11-12"}],"msrp":[{"value":70,"from":"2026-11-12"}],"retired":[]},
     {"id":266,"name":"Cutter Rambler","manufacturer":"Drake Interplanetary","wikiName":"Cutter Rambler","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":50,"from":"2026-11-12"}],"retired":[]},
     {"id":267,"name":"Sabre Firebird","manufacturer":"Aegis Dynamics","wikiName":"Sabre Firebird","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":185,"from":"2026-11-12"}],"retired":[]},
-    {"id":268,"name":"MPUV Tractor","manufacturer":"Argo Astronautics","wikiName":"MPUV Tractor","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":40,"from":"2026-11-12"}],"retired":[]},
+    {"id":268,"name":"MPUV","manufacturer":"Argo Astronautics","wikiName":"MPUV Tractor","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":40,"from":"2026-11-12"}],"retired":[]},
     {"id":269,"name":"F7A Hornet Mk I","manufacturer":"Anvil Aerospace","wikiName":"F7A Hornet Mk I","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[],"retired":[]},
     {"id":270,"name":"F7C Hornet Mk II","manufacturer":"Anvil Aerospace","wikiName":"F7C Hornet Mk II","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":175,"from":"2026-11-12"}],"retired":[]},
     {"id":271,"name":"Pulse","manufacturer":"Mirai","wikiName":"Pulse","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[{"from":"2026-11-12"}],"msrp":[{"value":30,"from":"2026-11-12"}],"retired":[]},
@@ -287,6 +287,7 @@
     {"id":328,"name":"Sabre Raven EX","manufacturer":"Aegis Dynamics","wikiName":"Sabre Raven EX","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":185,"from":"2026-11-12"}],"retired":[]},
     {"id":329,"name":"Marauder","manufacturer":"Drake Interplanetary","wikiName":"Marauder","status":[{"value":"flight-ready","from":"2026-11-17"}],"alwaysAvailable":[],"msrp":[{"value":150,"from":"2026-11-22"}],"retired":[]},
     {"id":330,"name":"Hyūn","manufacturer":"Gatac Manufacture","wikiName":"Hyūn","status":[{"value":"flight-ready","from":"2026-11-21"}],"alwaysAvailable":[],"msrp":[{"value":220,"from":"2026-11-21"}],"retired":[]},
-    {"id":331,"name":"M60","manufacturer":"Origin Jumpworks","wikiName":"M60","status":[{"value":"in-production","from":"2026-12-17"}],"alwaysAvailable":[],"msrp":[{"value":110,"from":"2026-12-17"}],"retired":[]}
+    {"id":331,"name":"M60","manufacturer":"Origin Jumpworks","wikiName":"M60","status":[{"value":"in-production","from":"2026-12-17"}],"alwaysAvailable":[],"msrp":[{"value":110,"from":"2026-12-17"}],"retired":[]},
+    {"id":332,"name":"RAPTOR","manufacturer":"MISC","status":[{"value":"flight-ready","from":"2026-12-19"}],"alwaysAvailable":[],"msrp":[],"retired":[]}
   ]
 }
