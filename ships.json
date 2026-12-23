@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 11,
-  "changedAt": "2026-12-19T10:03:16.246Z",
-  "generatedAt": "2026-12-19T10:03:16.246Z",
+  "revision": 12,
+  "changedAt": "2026-12-23T11:29:24.026Z",
+  "generatedAt": "2026-12-23T11:29:24.026Z",
   "sources": [
     {
       "id": "ship-matrix",
@@ -281,13 +281,15 @@
     {"id":320,"name":"Tyilui","manufacturer":"Gatac Manufacture","wikiName":"Tyilui","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":425,"from":"2026-11-12"}],"retired":[]},
     {"id":321,"name":"Basher","manufacturer":"Grey's Market","wikiName":"Basher","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":110,"from":"2026-11-12"}],"retired":[]},
     {"id":322,"name":"S-65 Stingray","manufacturer":"Kruger Intergalactic","wikiName":"S-65 Stingray","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":175,"from":"2026-11-12"}],"retired":[]},
+    {"id":323,"name":"HM6 Auxilia","manufacturer":"Anvil Aerospace","wikiName":"HM6 Auxilia","status":[{"value":"flight-ready","from":"2026-12-23"}],"alwaysAvailable":[],"msrp":[{"value":100,"from":"2026-12-23"}],"retired":[]},
+    {"id":324,"name":"MFC","manufacturer":"Greycat Industrial","wikiName":"MFC","status":[{"value":"flight-ready","from":"2026-12-23"}],"alwaysAvailable":[],"msrp":[],"retired":[]},
     {"id":325,"name":"Constellation Mk V Centaurus","manufacturer":"Roberts Space Industries","wikiName":"Constellation Mk V Centaurus","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":300,"from":"2026-11-12"}],"retired":[]},
     {"id":326,"name":"Skylark","manufacturer":"Roberts Space Industries","wikiName":"Skylark","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":45,"from":"2026-11-14"}],"retired":[]},
     {"id":327,"name":"ATLS IKTI Akuma","manufacturer":"Argo Astronautics","wikiName":"ATLS IKTI Akuma","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":50,"from":"2026-11-12"}],"retired":[]},
     {"id":328,"name":"Sabre Raven EX","manufacturer":"Aegis Dynamics","wikiName":"Sabre Raven EX","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":185,"from":"2026-11-12"}],"retired":[]},
     {"id":329,"name":"Marauder","manufacturer":"Drake Interplanetary","wikiName":"Marauder","status":[{"value":"flight-ready","from":"2026-11-17"}],"alwaysAvailable":[],"msrp":[{"value":150,"from":"2026-11-22"}],"retired":[]},
     {"id":330,"name":"Hyūn","manufacturer":"Gatac Manufacture","wikiName":"Hyūn","status":[{"value":"flight-ready","from":"2026-11-21"}],"alwaysAvailable":[],"msrp":[{"value":220,"from":"2026-11-21"}],"retired":[]},
-    {"id":331,"name":"M60","manufacturer":"Origin Jumpworks","wikiName":"M60","status":[{"value":"in-production","from":"2026-12-17"}],"alwaysAvailable":[],"msrp":[{"value":110,"from":"2026-12-17"}],"retired":[]},
-    {"id":332,"name":"RAPTOR","manufacturer":"MISC","status":[{"value":"flight-ready","from":"2026-12-19"}],"alwaysAvailable":[],"msrp":[],"retired":[]}
+    {"id":331,"name":"M60","manufacturer":"Origin Jumpworks","wikiName":"M60","status":[{"value":"in-production","from":"2026-12-17","to":"2026-12-23"},{"value":"flight-ready","from":"2026-12-23"}],"alwaysAvailable":[],"msrp":[{"value":110,"from":"2026-12-17"}],"retired":[]},
+    {"id":332,"name":"RAPTOR","manufacturer":"MISC","wikiName":"RAPTOR","status":[{"value":"flight-ready","from":"2026-12-19"}],"alwaysAvailable":[],"msrp":[],"retired":[]}
   ]
 }
