@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 12,
-  "changedAt": "2026-12-23T11:29:24.026Z",
-  "generatedAt": "2026-12-23T11:29:24.026Z",
+  "revision": 13,
+  "changedAt": "2026-12-28T13:08:10.938Z",
+  "generatedAt": "2026-12-28T13:08:10.938Z",
   "sources": [
     {
       "id": "ship-matrix",
@@ -282,7 +282,7 @@
     {"id":321,"name":"Basher","manufacturer":"Grey's Market","wikiName":"Basher","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":110,"from":"2026-11-12"}],"retired":[]},
     {"id":322,"name":"S-65 Stingray","manufacturer":"Kruger Intergalactic","wikiName":"S-65 Stingray","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":175,"from":"2026-11-12"}],"retired":[]},
     {"id":323,"name":"HM6 Auxilia","manufacturer":"Anvil Aerospace","wikiName":"HM6 Auxilia","status":[{"value":"flight-ready","from":"2026-12-23"}],"alwaysAvailable":[],"msrp":[{"value":100,"from":"2026-12-23"}],"retired":[]},
-    {"id":324,"name":"MFC","manufacturer":"Greycat Industrial","wikiName":"MFC","status":[{"value":"flight-ready","from":"2026-12-23"}],"alwaysAvailable":[],"msrp":[],"retired":[]},
+    {"id":324,"name":"MFC","manufacturer":"Greycat Industrial","wikiName":"MFC","status":[{"value":"flight-ready","from":"2026-12-23"}],"alwaysAvailable":[],"msrp":[{"value":50,"from":"2026-12-28"}],"retired":[]},
     {"id":325,"name":"Constellation Mk V Centaurus","manufacturer":"Roberts Space Industries","wikiName":"Constellation Mk V Centaurus","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":300,"from":"2026-11-12"}],"retired":[]},
     {"id":326,"name":"Skylark","manufacturer":"Roberts Space Industries","wikiName":"Skylark","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":45,"from":"2026-11-14"}],"retired":[]},
     {"id":327,"name":"ATLS IKTI Akuma","manufacturer":"Argo Astronautics","wikiName":"ATLS IKTI Akuma","status":[{"value":"flight-ready","from":"2026-11-12"}],"alwaysAvailable":[],"msrp":[{"value":50,"from":"2026-11-12"}],"retired":[]},
